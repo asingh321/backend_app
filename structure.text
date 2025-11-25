@@ -1,0 +1,43 @@
+
+├── app
+│   ├── app.py
+│   ├── config
+│   │   ├── config.py
+│   │   ├── __init__.py
+│   │   
+│   ├── core
+│   │   ├── auth.py
+│   │   ├── dependencies.py
+│   │   ├── __init__.py
+
+│   ├── db
+│   │   ├── database.py
+│   │   ├── __init__.py
+│   │   ├── mmodels
+│   │   │   ├── __init__.py
+│   │   └── schemas
+│   │       ├── __init__.py
+
+│   ├── exception_handlers.py
+│   ├── __init__.py
+│   ├── jobs
+│   │   ├── __init__.py
+
+│   ├── routers
+        ├── __init__.py
+│   │   ├── router.py
+
+│   │   └── user
+│   │       ├── __init__.py
+│   │       ├── user.py
+
+│   ├── services
+│   │   ├── __init__.py
+
+│   ├── templates
+
+│   └── utils
+│       ├── __init__.py
+
+├── main.py
+

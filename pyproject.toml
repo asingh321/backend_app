@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "user_app"
+version = "0.1.0"
+description = "My User App Project"
+authors = [
+    {name = "Amarjit", email = "you@example.com"},
+]
+dependencies = [
+    "sqlalchemy",
+    "alembic",
+    "fastapi",
+    "uvicorn",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
